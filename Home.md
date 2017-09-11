@@ -21,7 +21,7 @@ Application source is 100% testable and code is designed for testability support
 ## - API:
 * `APIClient`: Is main API call provider
 * `AuthenticationAPIClient`: Provides API calls for authentication 
-* `SearchMoviesAPIClient`: Provides search API REST calls.
+* `SearchDoctorsAPIClient`: Provides search API REST calls.
 ## - Providers:
 * `CachingProvider`: For saving successful queries.
 * `AuthenticationProvider`: Responsible for authentication logic implementation
